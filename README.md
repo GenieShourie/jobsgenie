@@ -1,0 +1,2 @@
+# jobsgenie
+AI career companion
